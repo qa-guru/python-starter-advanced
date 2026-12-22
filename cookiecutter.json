@@ -1,0 +1,5 @@
+{
+    "project_name": "my-automation-tests-project",
+    "project_slug": "{{ cookiecutter.project_name.lower().replace(' ', '-').replace('_', '-') }}",
+    "python_version": "3.12"
+}
